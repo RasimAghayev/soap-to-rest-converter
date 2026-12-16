@@ -11,6 +11,8 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown:
+      default-days: 7
     target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
@@ -25,6 +27,8 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    cooldown:
+      default-days: 7
     target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
